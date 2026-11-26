@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "asset": {
+    "id": "zminify_bentwood_v1",
+    "front_axis": "+Y",
+    "up_axis": "+Z",
+    "parts": {
+      "back": "data/chair/back.ply",
+      "seat": "data/chair/seat.ply",
+      "arm_left": "data/chair/arm_left.ply",
+      "arm_right": "data/chair/arm_right.ply",
+      "leg_front_left": "data/chair/leg_front_left.ply",
+      "leg_front_right": "data/chair/leg_front_right.ply",
+      "leg_rear_left": "data/chair/leg_rear_left.ply",
+      "leg_rear_right": "data/chair/leg_rear_right.ply"
+    }
+  },
+  "phase_a": {
+    "part": "arm_left",
+    "target_triangles": [400, 80]
+  },
+  "phase_b": {
+    "candidate_factors": [0.60, 0.80, 1.0, 1.40],
+    "surface_weight": 10.0,
+    "unique_evaluation_budget": 64,
+    "max_submissions": 2048
+  },
+  "phase_c": {
+    "pilot_seed": 2027,
+    "pilot_sample_size": 384,
+    "pilot_search_seeds": [101, 102],
+    "proposed_surface_weight": 10.0,
+    "search": {
+      "unique_evaluation_budget": 512,
+      "max_submissions": 8192,
+      "population_size": 24,
+      "tournament_size": 2,
+      "crossover_probability": 0.8,
+      "mutation_probability": 0.15,
+      "elite_count": 1,
+      "repair_policy": "error_per_face",
+      "mutation_mode": "independent",
+      "transfer_probability": 0.5
+    }
+  },
+  "triangle_budget": 2000,
+  "candidate_factors": [0.45, 0.65, 0.85, 1.0, 1.25, 1.5],
+  "views": {
+    "search_resolution": 512,
+    "review_resolution": 1024,
+    "search": [
+      {"id": "front", "azimuth_deg": 0, "elevation_deg": 0},
+      {"id": "side", "azimuth_deg": 90, "elevation_deg": 0},
+      {"id": "front_oblique", "azimuth_deg": 45, "elevation_deg": 20}
+    ],
+    "holdout": {"id": "rear_oblique", "azimuth_deg": 135, "elevation_deg": 20}
+  },
+  "surface": {
+    "samples_per_mesh": 20000,
+    "seed": 2026
+  },
+  "fitness": {
+    "surface_weight": null
+  },
+  "search": {
+    "unique_evaluation_budget": null,
+    "max_submissions": null,
+    "seeds": [0, 1, 2, 3, 4],
+    "population_size": 16,
+    "tournament_size": 3,
+    "crossover_probability": 0.8,
+    "mutation_probability": 0.25,
+    "elite_count": 1
+  },
+  "output_dir": "runs"
+}

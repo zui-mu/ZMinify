@@ -1,0 +1,5 @@
+method,seed,submissions,unique_evaluations,stop_reason,best_chromosome,best_fitness
+ga,101,597,512,unique_budget,"(4, 4, 3, 0, 3, 4, 4, 4)",0.9880749896742639
+ga,102,601,512,unique_budget,"(5, 4, 3, 0, 3, 2, 4, 4)",0.9881520423098847
+random,101,513,512,unique_budget,"(5, 5, 2, 0, 3, 3, 4, 3)",0.9877627501352697
+random,102,514,512,unique_budget,"(4, 5, 2, 1, 3, 2, 4, 3)",0.987826449940644

@@ -1,0 +1,411 @@
+{
+  "groups": {
+    "back": [
+      "back"
+    ],
+    "seat": [
+      "seat"
+    ],
+    "arms": [
+      "arm_left",
+      "arm_right"
+    ],
+    "legs": [
+      "leg_front_left",
+      "leg_front_right",
+      "leg_rear_left",
+      "leg_rear_right"
+    ]
+  },
+  "multipliers": [
+    0.6,
+    0.8,
+    1.0,
+    1.4
+  ],
+  "calibrated_uniform_ratio": 0.05079075425790754,
+  "group_actual_faces": {
+    "back": [
+      162,
+      218,
+      272,
+      382
+    ],
+    "seat": [
+      174,
+      234,
+      292,
+      408
+    ],
+    "arms": [
+      548,
+      732,
+      916,
+      1284
+    ],
+    "legs": [
+      312,
+      416,
+      520,
+      728
+    ]
+  },
+  "part_area_weights": {
+    "back": 0.32654133732706825,
+    "seat": 0.34140955307219134,
+    "arm_left": 0.0678298836353148,
+    "arm_right": 0.06782983005204136,
+    "leg_front_left": 0.04903606860274442,
+    "leg_front_right": 0.04903606860274451,
+    "leg_rear_left": 0.04915862935394765,
+    "leg_rear_right": 0.049158629353947665
+  },
+  "parts": {
+    "back": [
+      {
+        "level": 0,
+        "requested_triangles": 163,
+        "actual_triangles": 162,
+        "mesh_path": "meshes/back_level0.ply",
+        "surface_error": 0.0004955323832543448,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 218,
+        "actual_triangles": 218,
+        "mesh_path": "meshes/back_level1.ply",
+        "surface_error": 0.0003684513617854738,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 273,
+        "actual_triangles": 272,
+        "mesh_path": "meshes/back_level2.ply",
+        "surface_error": 0.00029873343331279377,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 382,
+        "actual_triangles": 382,
+        "mesh_path": "meshes/back_level3.ply",
+        "surface_error": 0.00021395851897327897,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "seat": [
+      {
+        "level": 0,
+        "requested_triangles": 175,
+        "actual_triangles": 174,
+        "mesh_path": "meshes/seat_level0.ply",
+        "surface_error": 0.000922835728192517,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 234,
+        "actual_triangles": 234,
+        "mesh_path": "meshes/seat_level1.ply",
+        "surface_error": 0.0006271064290835673,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 292,
+        "actual_triangles": 292,
+        "mesh_path": "meshes/seat_level2.ply",
+        "surface_error": 0.0005066268389841277,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 409,
+        "actual_triangles": 408,
+        "mesh_path": "meshes/seat_level3.ply",
+        "surface_error": 0.00033779151095750693,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "arm_left": [
+      {
+        "level": 0,
+        "requested_triangles": 275,
+        "actual_triangles": 274,
+        "mesh_path": "meshes/arm_left_level0.ply",
+        "surface_error": 0.0007910914946014625,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 367,
+        "actual_triangles": 366,
+        "mesh_path": "meshes/arm_left_level1.ply",
+        "surface_error": 0.0005794542648829148,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 459,
+        "actual_triangles": 458,
+        "mesh_path": "meshes/arm_left_level2.ply",
+        "surface_error": 0.0004509856173248694,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 642,
+        "actual_triangles": 642,
+        "mesh_path": "meshes/arm_left_level3.ply",
+        "surface_error": 0.0003134622317935819,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "arm_right": [
+      {
+        "level": 0,
+        "requested_triangles": 275,
+        "actual_triangles": 274,
+        "mesh_path": "meshes/arm_right_level0.ply",
+        "surface_error": 0.000776171379234808,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 367,
+        "actual_triangles": 366,
+        "mesh_path": "meshes/arm_right_level1.ply",
+        "surface_error": 0.0005664712588076895,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 459,
+        "actual_triangles": 458,
+        "mesh_path": "meshes/arm_right_level2.ply",
+        "surface_error": 0.0004543139319328818,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 642,
+        "actual_triangles": 642,
+        "mesh_path": "meshes/arm_right_level3.ply",
+        "surface_error": 0.0003153678873262827,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "leg_front_left": [
+      {
+        "level": 0,
+        "requested_triangles": 78,
+        "actual_triangles": 78,
+        "mesh_path": "meshes/leg_front_left_level0.ply",
+        "surface_error": 0.00048590125057332745,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 104,
+        "actual_triangles": 104,
+        "mesh_path": "meshes/leg_front_left_level1.ply",
+        "surface_error": 0.00037008744385021923,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 130,
+        "actual_triangles": 130,
+        "mesh_path": "meshes/leg_front_left_level2.ply",
+        "surface_error": 0.0002599883171316219,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 182,
+        "actual_triangles": 182,
+        "mesh_path": "meshes/leg_front_left_level3.ply",
+        "surface_error": 0.00017558873262541185,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "leg_front_right": [
+      {
+        "level": 0,
+        "requested_triangles": 78,
+        "actual_triangles": 78,
+        "mesh_path": "meshes/leg_front_right_level0.ply",
+        "surface_error": 0.00047808614635237614,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 104,
+        "actual_triangles": 104,
+        "mesh_path": "meshes/leg_front_right_level1.ply",
+        "surface_error": 0.00036536347833051675,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 130,
+        "actual_triangles": 130,
+        "mesh_path": "meshes/leg_front_right_level2.ply",
+        "surface_error": 0.0002762732507963318,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 182,
+        "actual_triangles": 182,
+        "mesh_path": "meshes/leg_front_right_level3.ply",
+        "surface_error": 0.00018942082726501667,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "leg_rear_left": [
+      {
+        "level": 0,
+        "requested_triangles": 78,
+        "actual_triangles": 78,
+        "mesh_path": "meshes/leg_rear_left_level0.ply",
+        "surface_error": 0.0005456850689408176,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 104,
+        "actual_triangles": 104,
+        "mesh_path": "meshes/leg_rear_left_level1.ply",
+        "surface_error": 0.00039827537658549306,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 130,
+        "actual_triangles": 130,
+        "mesh_path": "meshes/leg_rear_left_level2.ply",
+        "surface_error": 0.00028980531689917343,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 182,
+        "actual_triangles": 182,
+        "mesh_path": "meshes/leg_rear_left_level3.ply",
+        "surface_error": 0.00019423391439159319,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ],
+    "leg_rear_right": [
+      {
+        "level": 0,
+        "requested_triangles": 78,
+        "actual_triangles": 78,
+        "mesh_path": "meshes/leg_rear_right_level0.ply",
+        "surface_error": 0.0005655740948428496,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 1,
+        "requested_triangles": 104,
+        "actual_triangles": 104,
+        "mesh_path": "meshes/leg_rear_right_level1.ply",
+        "surface_error": 0.0003990457406338146,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      },
+      {
+        "level": 2,
+        "requested_triangles": 130,
+        "actual_triangles": 130,
+        "mesh_path": "meshes/leg_rear_right_level2.ply",
+        "surface_error": 0.0002818729640488287,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": true
+      },
+      {
+        "level": 3,
+        "requested_triangles": 182,
+        "actual_triangles": 182,
+        "mesh_path": "meshes/leg_rear_right_level3.ply",
+        "surface_error": 0.00019162698721048727,
+        "watertight": true,
+        "orientable": true,
+        "is_uniform_baseline_level": false
+      }
+    ]
+  },
+  "input_sha256": {
+    "back": "54e3c87486301e218388f9dbfecb8f2dd02352947960eca232f6673978d2ceb0",
+    "seat": "e38fc8e652887ac83f1d3061be837c9b65b4303f49870b088f6687d422a9f2da",
+    "arm_left": "e593252ea4eb3a572c28c3632b8f28c9a0e63189a445e046ba90bc15726f66ec",
+    "arm_right": "f0c86d733a0c3c0db18256e15d9c214865ffa844ad1c9279d90235f7d2c87d90",
+    "leg_front_left": "ade2d72471906cdeb239105a6bf21133a3b0f9b46881d9ff399c4e42bbf87c08",
+    "leg_front_right": "1f107fb29657a22f351419615454997347c6026889267b6c7c44239a8002a1d3",
+    "leg_rear_left": "870a6d0c2acf5b03be7d2ca986eaf3f0633de66c241b8ef11145c27ba1b3c0b5",
+    "leg_rear_right": "be81283059c691b88a9ac1ce731d062f6e393e3c5e4b69e8eadc7925274fae87"
+  }
+}

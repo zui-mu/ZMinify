@@ -1,0 +1,10 @@
+first_part,second_part,minimum_intersects,uniform_intersects,best_intersects
+seat,back,True,True,True
+seat,leg_front_left,True,True,True
+seat,leg_front_right,True,True,True
+seat,leg_rear_left,True,True,True
+seat,leg_rear_right,True,True,True
+seat,arm_left,True,True,True
+back,arm_left,True,True,True
+seat,arm_right,True,True,True
+back,arm_right,True,True,True

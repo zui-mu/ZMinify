@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.idea/
+configs/*.local.json
+data/**/*.ply
+!data/chair/*.ply
+/runs/*
+!/runs/README.md
+!/runs/chair_asset_review/
+!/runs/stage-a-chair/
+!/runs/stage-b-chair/
+!/runs/stage-b-search-replay/
+!/runs/stage-c-pilot/
+!/runs/stage-c-chair/

@@ -1,0 +1,244 @@
+{
+  "asset_id": "zminify_bentwood_v1",
+  "source": "Original procedural model generated in this project, no external mesh or texture",
+  "unit": "m",
+  "front": "+Y",
+  "up": "+Z",
+  "blender_version": "5.2.3 LTS",
+  "source_blend": "chair.blend",
+  "parts": {
+    "back": {
+      "file": "back.ply",
+      "vertices": 2690,
+      "triangles": 5376,
+      "bounds_min_m": [
+        -0.2360069900751114,
+        -0.336234986782074,
+        0.43700000643730164
+      ],
+      "bounds_max_m": [
+        0.2360069900751114,
+        -0.16223809123039246,
+        0.9430000185966492
+      ],
+      "sha256": "54e3c87486301e218388f9dbfecb8f2dd02352947960eca232f6673978d2ceb0"
+    },
+    "seat": {
+      "file": "seat.ply",
+      "vertices": 2882,
+      "triangles": 5760,
+      "bounds_min_m": [
+        -0.257999986410141,
+        -0.22200000286102295,
+        0.4319252073764801
+      ],
+      "bounds_max_m": [
+        0.257999986410141,
+        0.2460000067949295,
+        0.4898771047592163
+      ],
+      "sha256": "e38fc8e652887ac83f1d3061be837c9b65b4303f49870b088f6687d422a9f2da"
+    },
+    "arm_left": {
+      "file": "arm_left.ply",
+      "vertices": 4522,
+      "triangles": 9040,
+      "bounds_min_m": [
+        -0.2894629240036011,
+        -0.24216382205486298,
+        0.4345143437385559
+      ],
+      "bounds_max_m": [
+        -0.15620973706245422,
+        0.23664160072803497,
+        0.7422260642051697
+      ],
+      "sha256": "e593252ea4eb3a572c28c3632b8f28c9a0e63189a445e046ba90bc15726f66ec"
+    },
+    "arm_right": {
+      "file": "arm_right.ply",
+      "vertices": 4522,
+      "triangles": 9040,
+      "bounds_min_m": [
+        0.15620973706245422,
+        -0.24216382205486298,
+        0.4345143437385559
+      ],
+      "bounds_max_m": [
+        0.2894629240036011,
+        0.23664160072803497,
+        0.7422260642051697
+      ],
+      "sha256": "f0c86d733a0c3c0db18256e15d9c214865ffa844ad1c9279d90235f7d2c87d90"
+    },
+    "leg_front_left": {
+      "file": "leg_front_left.ply",
+      "vertices": 1282,
+      "triangles": 2560,
+      "bounds_min_m": [
+        -0.23068921267986298,
+        0.125450000166893,
+        0.0
+      ],
+      "bounds_max_m": [
+        -0.14100000262260437,
+        0.23261938989162445,
+        0.46399998664855957
+      ],
+      "sha256": "ade2d72471906cdeb239105a6bf21133a3b0f9b46881d9ff399c4e42bbf87c08"
+    },
+    "leg_front_right": {
+      "file": "leg_front_right.ply",
+      "vertices": 1282,
+      "triangles": 2560,
+      "bounds_min_m": [
+        0.14100000262260437,
+        0.125450000166893,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.23068921267986298,
+        0.23261938989162445,
+        0.46399998664855957
+      ],
+      "sha256": "1f107fb29657a22f351419615454997347c6026889267b6c7c44239a8002a1d3"
+    },
+    "leg_rear_left": {
+      "file": "leg_rear_left.ply",
+      "vertices": 1282,
+      "triangles": 2560,
+      "bounds_min_m": [
+        -0.23068921267986298,
+        -0.2524760961532593,
+        0.0
+      ],
+      "bounds_max_m": [
+        -0.14100000262260437,
+        -0.1294500082731247,
+        0.46399998664855957
+      ],
+      "sha256": "870a6d0c2acf5b03be7d2ca986eaf3f0633de66c241b8ef11145c27ba1b3c0b5"
+    },
+    "leg_rear_right": {
+      "file": "leg_rear_right.ply",
+      "vertices": 1282,
+      "triangles": 2560,
+      "bounds_min_m": [
+        0.14100000262260437,
+        -0.2524760961532593,
+        0.0
+      ],
+      "bounds_max_m": [
+        0.23068921267986298,
+        -0.1294500082731247,
+        0.46399998664855957
+      ],
+      "sha256": "be81283059c691b88a9ac1ce731d062f6e393e3c5e4b69e8eadc7925274fae87"
+    }
+  },
+  "total_triangles": 39456,
+  "assembly_contacts": [
+    [
+      "seat",
+      "back"
+    ],
+    [
+      "seat",
+      "leg_front_left"
+    ],
+    [
+      "seat",
+      "leg_front_right"
+    ],
+    [
+      "seat",
+      "leg_rear_left"
+    ],
+    [
+      "seat",
+      "leg_rear_right"
+    ],
+    [
+      "seat",
+      "arm_left"
+    ],
+    [
+      "back",
+      "arm_left"
+    ],
+    [
+      "seat",
+      "arm_right"
+    ],
+    [
+      "back",
+      "arm_right"
+    ]
+  ],
+  "topology_checks": [
+    "closed manifold",
+    "consistent outward winding",
+    "nonzero face area",
+    "PLY round trip"
+  ],
+  "review_audit": {
+    "profile": "render",
+    "eps": 0.000125,
+    "tol": 0.002501,
+    "gap": 0.012504,
+    "pass": true,
+    "errors": [],
+    "warnings": [],
+    "per_object": {
+      "back": {
+        "tris": 5376,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "seat": {
+        "tris": 5760,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "arm_left": {
+        "tris": 9040,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "arm_right": {
+        "tris": 9040,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "leg_front_left": {
+        "tris": 2560,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "leg_front_right": {
+        "tris": 2560,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "leg_rear_left": {
+        "tris": 2560,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      },
+      "leg_rear_right": {
+        "tris": 2560,
+        "parts": 1,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    "skipped": []
+  }
+}

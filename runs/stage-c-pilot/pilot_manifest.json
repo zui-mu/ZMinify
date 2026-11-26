@@ -1,0 +1,103 @@
+{
+  "asset_id": "zminify_bentwood_v1",
+  "normalization_diagonal_m": 1.2503606520959272,
+  "uniform_ratio": 0.05079075425790754,
+  "counts": [
+    [
+      122,
+      176,
+      232,
+      272,
+      340,
+      408
+    ],
+    [
+      130,
+      190,
+      248,
+      292,
+      364,
+      438
+    ],
+    [
+      206,
+      298,
+      390,
+      458,
+      572,
+      688
+    ],
+    [
+      206,
+      298,
+      390,
+      458,
+      572,
+      688
+    ],
+    [
+      58,
+      84,
+      110,
+      130,
+      162,
+      194
+    ],
+    [
+      58,
+      84,
+      110,
+      130,
+      162,
+      194
+    ],
+    [
+      58,
+      84,
+      110,
+      130,
+      162,
+      194
+    ],
+    [
+      58,
+      84,
+      110,
+      130,
+      162,
+      194
+    ]
+  ],
+  "total_combinations": 1679616,
+  "feasible_combinations": 1076809,
+  "feasible_within_20_faces": 47055,
+  "weight_sample_size": 384,
+  "weight_sample_seed": 2027,
+  "iou_10th_90th": [
+    0.9836586224039849,
+    0.9894395546672614
+  ],
+  "error_10th_90th": [
+    0.0004003266429203846,
+    0.0007315195006496335
+  ],
+  "proposed_weight": 10.0,
+  "proposed_penalty_to_iou_spread_ratio": 0.5729056191043104,
+  "weight_rule": "Keep proposed lambda for a penalty-to-IoU 10th–90th percentile spread ratio in [0.5, 2]; otherwise match spreads.",
+  "surface_weight": 10.0,
+  "planned_unique_evaluations": 512,
+  "frozen_unique_evaluations": 512,
+  "search_seeds": [
+    101,
+    102
+  ],
+  "formal_search_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "submissions_cap": 8192,
+  "protocol_sha256": "6c54cc68b667342cab0beaad2d2f6d0658aeb0b5478a6c8d6d294dbe8925cdfc"
+}

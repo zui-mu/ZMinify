@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.blend binary
+*.docx binary
+*.npz binary
+*.ply binary
+*.png binary
+/runs/**/*.csv -text
+/runs/**/*.json -text

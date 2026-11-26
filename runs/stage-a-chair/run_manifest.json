@@ -1,0 +1,61 @@
+{
+  "stage": "A",
+  "asset_id": "zminify_bentwood_v1",
+  "part": "arm_left",
+  "input_path": "data/chair/arm_left.ply",
+  "input_sha256": "e593252ea4eb3a572c28c3632b8f28c9a0e63189a445e046ba90bc15726f66ec",
+  "input_triangles": 9040,
+  "normalization": {
+    "reference": "arm_left",
+    "center": [
+      -0.22283633053302765,
+      -0.0027611106634140015,
+      0.5883702039718628
+    ],
+    "diagonal": 0.5845490121698995
+  },
+  "camera": {
+    "projection": "orthographic",
+    "resolution": 512,
+    "half_extent": 0.6,
+    "views": [
+      {
+        "id": "front",
+        "azimuth_deg": 0,
+        "elevation_deg": 0
+      },
+      {
+        "id": "side",
+        "azimuth_deg": 90,
+        "elevation_deg": 0
+      },
+      {
+        "id": "front_oblique",
+        "azimuth_deg": 45,
+        "elevation_deg": 20
+      }
+    ]
+  },
+  "surface": {
+    "samples_per_mesh": 20000,
+    "seed": 2026
+  },
+  "software": {
+    "python": "3.11.9",
+    "open3d": "0.19.0",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  },
+  "reference_timings": {
+    "open3d_import_seconds": 1.0636393000004318,
+    "read_and_normalize_seconds": 0.0017312999998466694,
+    "projection_seconds": 0.037932899999759684,
+    "surface_sampling_seconds": 0.014718299999913143
+  },
+  "actual_triangles": [
+    400,
+    80
+  ],
+  "roundtrip_checked": true,
+  "silhouettes_nonempty_and_away_from_border": true
+}

@@ -1,0 +1,5 @@
+group,from_level,to_level,faces_saved,weighted_error_increase,weighted_error_added_per_face,covers_overage
+back,3,2,110,2.7682513900212813e-05,2.5165921727466196e-07,True
+seat,2,1,58,4.1132883010170474e-05,7.091876381063875e-07,False
+arms,2,1,184,1.632162583565795e-05,8.870448823727147e-08,True
+legs,2,1,104,2.0859755394710418e-05,2.005745711029848e-07,False

@@ -1,0 +1,74 @@
+{
+  "stage": "C",
+  "asset_id": "zminify_bentwood_v1",
+  "input_sha256": {
+    "back": "54e3c87486301e218388f9dbfecb8f2dd02352947960eca232f6673978d2ceb0",
+    "seat": "e38fc8e652887ac83f1d3061be837c9b65b4303f49870b088f6687d422a9f2da",
+    "arm_left": "e593252ea4eb3a572c28c3632b8f28c9a0e63189a445e046ba90bc15726f66ec",
+    "arm_right": "f0c86d733a0c3c0db18256e15d9c214865ffa844ad1c9279d90235f7d2c87d90",
+    "leg_front_left": "ade2d72471906cdeb239105a6bf21133a3b0f9b46881d9ff399c4e42bbf87c08",
+    "leg_front_right": "1f107fb29657a22f351419615454997347c6026889267b6c7c44239a8002a1d3",
+    "leg_rear_left": "870a6d0c2acf5b03be7d2ca986eaf3f0633de66c241b8ef11145c27ba1b3c0b5",
+    "leg_rear_right": "be81283059c691b88a9ac1ce731d062f6e393e3c5e4b69e8eadc7925274fae87"
+  },
+  "normalization": {
+    "reference": "whole_chair",
+    "center": [
+      0.0,
+      -0.045117489993572235,
+      0.4715000092983246
+    ],
+    "diagonal_m": 1.2503606520959272
+  },
+  "uniform_ratio": 0.05079075425790754,
+  "shared_unique_evaluation_budget": 512,
+  "representative_seeds": {
+    "uniform_qem": null,
+    "whole_qem": null,
+    "ga": 1,
+    "random": 3
+  },
+  "chromosomes": {
+    "uniform_qem": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "ga": [
+      5,
+      4,
+      3,
+      0,
+      3,
+      2,
+      4,
+      4
+    ],
+    "random": [
+      4,
+      5,
+      3,
+      0,
+      3,
+      3,
+      3,
+      4
+    ]
+  },
+  "holdout_used_for_search": false,
+  "or_checks": 8,
+  "protocol_sha256": "6c54cc68b667342cab0beaad2d2f6d0658aeb0b5478a6c8d6d294dbe8925cdfc",
+  "prepare_seconds": 5.096893099999761,
+  "search_seconds": 10.372675900000104,
+  "software": {
+    "python": "3.11.9",
+    "open3d": "0.19.0",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  }
+}

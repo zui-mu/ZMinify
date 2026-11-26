@@ -1,0 +1,11 @@
+method,seed,submissions,unique_evaluations,stop_reason,best_chromosome,best_fitness,gap_to_exhaustive,hit_optimum
+ga,0,2048,30,max_submissions,"(3, 3, 1, 1)",0.986201677780876,0.0007396291062331528,False
+ga,1,2048,42,max_submissions,"(3, 2, 0, 3)",0.9863265558906094,0.0006147509964997688,False
+ga,2,2048,22,max_submissions,"(2, 2, 2, 2)",0.9862874599480498,0.0006538469390593438,False
+ga,3,2048,38,max_submissions,"(2, 2, 2, 2)",0.9862874599480498,0.0006538469390593438,False
+ga,4,2048,46,max_submissions,"(3, 2, 1, 2)",0.9869413068871091,0.0,True
+random,0,89,64,unique_budget,"(2, 2, 2, 2)",0.9862874599480498,0.0006538469390593438,False
+random,1,87,64,unique_budget,"(2, 2, 2, 2)",0.9862874599480498,0.0006538469390593438,False
+random,2,105,64,unique_budget,"(2, 2, 2, 2)",0.9862874599480498,0.0006538469390593438,False
+random,3,90,64,unique_budget,"(3, 2, 1, 2)",0.9869413068871091,0.0,True
+random,4,94,64,unique_budget,"(3, 2, 1, 2)",0.9869413068871091,0.0,True

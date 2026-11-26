@@ -1,0 +1,9 @@
+part,high_triangles,uniform_qem_triangles,ga_triangles,random_triangles
+back,5376,272,408,340
+seat,5760,292,364,438
+arm_left,9040,458,458,458
+arm_right,9040,458,206,206
+leg_front_left,2560,130,130,130
+leg_front_right,2560,130,110,130
+leg_rear_left,2560,130,162,130
+leg_rear_right,2560,130,162,162

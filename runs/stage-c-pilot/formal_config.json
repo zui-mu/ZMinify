@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "asset": {
+    "id": "zminify_bentwood_v1",
+    "front_axis": "+Y",
+    "up_axis": "+Z",
+    "parts": {
+      "back": "data/chair/back.ply",
+      "seat": "data/chair/seat.ply",
+      "arm_left": "data/chair/arm_left.ply",
+      "arm_right": "data/chair/arm_right.ply",
+      "leg_front_left": "data/chair/leg_front_left.ply",
+      "leg_front_right": "data/chair/leg_front_right.ply",
+      "leg_rear_left": "data/chair/leg_rear_left.ply",
+      "leg_rear_right": "data/chair/leg_rear_right.ply"
+    }
+  },
+  "phase_a": {
+    "part": "arm_left",
+    "target_triangles": [
+      400,
+      80
+    ]
+  },
+  "phase_b": {
+    "candidate_factors": [
+      0.6,
+      0.8,
+      1.0,
+      1.4
+    ],
+    "surface_weight": 10.0,
+    "unique_evaluation_budget": 64,
+    "max_submissions": 2048
+  },
+  "phase_c": {
+    "pilot_seed": 2027,
+    "pilot_sample_size": 384,
+    "pilot_search_seeds": [
+      101,
+      102
+    ],
+    "proposed_surface_weight": 10.0,
+    "search": {
+      "unique_evaluation_budget": 512,
+      "max_submissions": 8192,
+      "population_size": 24,
+      "tournament_size": 2,
+      "crossover_probability": 0.8,
+      "mutation_probability": 0.15,
+      "elite_count": 1,
+      "repair_policy": "error_per_face",
+      "mutation_mode": "independent",
+      "transfer_probability": 0.5
+    },
+    "frozen": {
+      "surface_weight": 10.0,
+      "unique_evaluation_budget": 512,
+      "max_submissions": 8192,
+      "input_sha256": {
+        "back": "54e3c87486301e218388f9dbfecb8f2dd02352947960eca232f6673978d2ceb0",
+        "seat": "e38fc8e652887ac83f1d3061be837c9b65b4303f49870b088f6687d422a9f2da",
+        "arm_left": "e593252ea4eb3a572c28c3632b8f28c9a0e63189a445e046ba90bc15726f66ec",
+        "arm_right": "f0c86d733a0c3c0db18256e15d9c214865ffa844ad1c9279d90235f7d2c87d90",
+        "leg_front_left": "ade2d72471906cdeb239105a6bf21133a3b0f9b46881d9ff399c4e42bbf87c08",
+        "leg_front_right": "1f107fb29657a22f351419615454997347c6026889267b6c7c44239a8002a1d3",
+        "leg_rear_left": "870a6d0c2acf5b03be7d2ca986eaf3f0633de66c241b8ef11145c27ba1b3c0b5",
+        "leg_rear_right": "be81283059c691b88a9ac1ce731d062f6e393e3c5e4b69e8eadc7925274fae87"
+      },
+      "face_counts": [
+        [
+          122,
+          176,
+          232,
+          272,
+          340,
+          408
+        ],
+        [
+          130,
+          190,
+          248,
+          292,
+          364,
+          438
+        ],
+        [
+          206,
+          298,
+          390,
+          458,
+          572,
+          688
+        ],
+        [
+          206,
+          298,
+          390,
+          458,
+          572,
+          688
+        ],
+        [
+          58,
+          84,
+          110,
+          130,
+          162,
+          194
+        ],
+        [
+          58,
+          84,
+          110,
+          130,
+          162,
+          194
+        ],
+        [
+          58,
+          84,
+          110,
+          130,
+          162,
+          194
+        ],
+        [
+          58,
+          84,
+          110,
+          130,
+          162,
+          194
+        ]
+      ],
+      "protocol_sha256": "6c54cc68b667342cab0beaad2d2f6d0658aeb0b5478a6c8d6d294dbe8925cdfc"
+    }
+  },
+  "triangle_budget": 2000,
+  "candidate_factors": [
+    0.45,
+    0.65,
+    0.85,
+    1.0,
+    1.25,
+    1.5
+  ],
+  "views": {
+    "search_resolution": 512,
+    "review_resolution": 1024,
+    "search": [
+      {
+        "id": "front",
+        "azimuth_deg": 0,
+        "elevation_deg": 0
+      },
+      {
+        "id": "side",
+        "azimuth_deg": 90,
+        "elevation_deg": 0
+      },
+      {
+        "id": "front_oblique",
+        "azimuth_deg": 45,
+        "elevation_deg": 20
+      }
+    ],
+    "holdout": {
+      "id": "rear_oblique",
+      "azimuth_deg": 135,
+      "elevation_deg": 20
+    }
+  },
+  "surface": {
+    "samples_per_mesh": 20000,
+    "seed": 2026
+  },
+  "fitness": {
+    "surface_weight": null
+  },
+  "search": {
+    "unique_evaluation_budget": null,
+    "max_submissions": null,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "population_size": 16,
+    "tournament_size": 3,
+    "crossover_probability": 0.8,
+    "mutation_probability": 0.25,
+    "elite_count": 1
+  },
+  "output_dir": "runs"
+}

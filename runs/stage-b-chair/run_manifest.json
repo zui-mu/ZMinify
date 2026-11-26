@@ -1,0 +1,106 @@
+{
+  "stage": "B",
+  "asset_id": "zminify_bentwood_v1",
+  "software": {
+    "open3d": "0.19.0",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2"
+  },
+  "normalization": {
+    "reference": "whole_chair",
+    "center": [
+      0.0,
+      -0.045117489993572235,
+      0.4715000092983246
+    ],
+    "diagonal_world": 1.2503606520959272
+  },
+  "surface_error_unit": "fraction_of_original_whole_chair_bounding_box_diagonal",
+  "count": {
+    "raw": 256,
+    "feasible": 160,
+    "over_budget": 96
+  },
+  "budget_repair_checked_combinations": 256,
+  "uniform": {
+    "chromosome": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "back": 2,
+    "seat": 2,
+    "arms": 2,
+    "legs": 2,
+    "actual_triangles": 2000,
+    "feasible": true,
+    "fitness": 0.9862874599480498,
+    "mean_iou": 0.9901506747078958,
+    "part_error_fraction": 0.0003863214759845981,
+    "iou_front": 0.9944339707334591,
+    "iou_side": 0.987149778807668,
+    "iou_front_oblique": 0.9888682745825603,
+    "repaired_chromosome": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "repaired_actual_triangles": 2000
+  },
+  "exhaustive_best": {
+    "chromosome": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "back": 3,
+    "seat": 2,
+    "arms": 1,
+    "legs": 2,
+    "actual_triangles": 1926,
+    "feasible": true,
+    "fitness": 0.9869413068871091,
+    "mean_iou": 0.9906909127663096,
+    "part_error_fraction": 0.00037496058792004324,
+    "iou_front": 0.9952718676122931,
+    "iou_side": 0.986328261936479,
+    "iou_front_oblique": 0.9904726087501567,
+    "repaired_chromosome": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "repaired_actual_triangles": 1926
+  },
+  "or_verification": {
+    "combinations": 256,
+    "views_per_combination": 3,
+    "mismatched_combinations": 0,
+    "total_different_pixels": 0
+  },
+  "search_common_prefix": {
+    "unique_evaluations": 22,
+    "mean_best_fitness": {
+      "ga": 0.9862531470811803,
+      "random": 0.9862531470811803
+    }
+  },
+  "assembly": {
+    "declared_contacts": 9,
+    "level_pairs": 144,
+    "intersecting_level_pairs": 144
+  },
+  "timings": {
+    "read_and_normalize_seconds": 1.28544889999921,
+    "candidate_generation_seconds": 1.885924100000011,
+    "score_cache_seconds": 1.5517505999996501,
+    "exhaustive_seconds": 0.2642196000006152,
+    "all_or_checks_seconds": 8.22016959999928,
+    "all_search_runs_seconds": 0.8536616999999751,
+    "total_seconds": 16.30242719999933
+  }
+}

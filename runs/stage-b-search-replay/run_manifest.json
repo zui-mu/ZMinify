@@ -1,0 +1,163 @@
+{
+  "source_run": "stage-b-chair",
+  "source_sha256": {
+    "candidates.json": "4de8392d5ea6e66bd64f26d6af678ab135cee56cfb5457113bf7a7f90737b99f",
+    "exhaustive.csv": "4c34b9058dbd5506e0536a078c67ff88038f478c5371815908b9958d68dc6e24",
+    "run_config.json": "e1559fef8ecb2620e8df4b0093767bf821b5fc5e779af4ca72b06c5695034b99",
+    "run_manifest.json": "dbda63b8b17774c58e48c64e7ed4e31369064294ae5842a560217a5ff688d8f8",
+    "search_summary.csv": "263d41e7b5f3d45e1ce57491ec813c375394e08875d45ad570ea84ab6469b6d0",
+    "search_trace.csv": "b3a491388f86ed44f8c5d26f66e82876f6ca0ed18e6b14acc242c399b01fadcc"
+  },
+  "original_replay_exact": true,
+  "score_source": "saved Stage-B exhaustive fitness table (search timing excludes geometry scoring)",
+  "triangle_budget": 2000,
+  "planned_unique_evaluations": 64,
+  "max_submissions": 2048,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "original_parameters": {
+    "population_size": 16,
+    "tournament_size": 3,
+    "crossover_probability": 0.8,
+    "mutation_probability": 0.25,
+    "elite_count": 1,
+    "repair_policy": "original",
+    "mutation_mode": "single",
+    "transfer_probability": 0.0
+  },
+  "enhanced_parameters": {
+    "population_size": 24,
+    "tournament_size": 2,
+    "crossover_probability": 0.8,
+    "mutation_probability": 0.15,
+    "elite_count": 1,
+    "repair_policy": "error_per_face",
+    "mutation_mode": "independent",
+    "transfer_probability": 0.5
+  },
+  "coupled_transition": {
+    "uniform": {
+      "chromosome": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "actual_triangles": 2000,
+      "fitness": 0.9862874599480498
+    },
+    "back_upgrade_proposal": {
+      "chromosome": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "actual_triangles": 2110,
+      "fitness": null
+    },
+    "overage": 110,
+    "arms_first_intermediate": {
+      "chromosome": [
+        2,
+        2,
+        1,
+        2
+      ],
+      "actual_triangles": 1816,
+      "fitness": 0.9853096073322836
+    },
+    "original_repair": {
+      "chromosome": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "actual_triangles": 2000,
+      "fitness": 0.9862874599480498
+    },
+    "enhanced_repair": {
+      "chromosome": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "actual_triangles": 1926,
+      "fitness": 0.9869413068871091
+    },
+    "exhaustive_best": {
+      "chromosome": [
+        3,
+        2,
+        1,
+        2
+      ],
+      "actual_triangles": 1926,
+      "fitness": 0.9869413068871091
+    }
+  },
+  "comparisons": {
+    "original_methods": {
+      "unique_evaluations": 22,
+      "methods": {
+        "original_ga": {
+          "mean_best_fitness": 0.9862531470811803,
+          "optimum_hits": 0,
+          "runs": 5
+        },
+        "original_random": {
+          "mean_best_fitness": 0.9862531470811803,
+          "optimum_hits": 0,
+          "runs": 5
+        }
+      }
+    },
+    "enhanced_methods": {
+      "unique_evaluations": 64,
+      "methods": {
+        "enhanced_ga": {
+          "mean_best_fitness": 0.9869413068871091,
+          "optimum_hits": 5,
+          "runs": 5
+        },
+        "enhanced_random": {
+          "mean_best_fitness": 0.9869413068871091,
+          "optimum_hits": 5,
+          "runs": 5
+        }
+      }
+    },
+    "all_profiles": {
+      "unique_evaluations": 22,
+      "methods": {
+        "original_ga": {
+          "mean_best_fitness": 0.9862531470811803,
+          "optimum_hits": 0,
+          "runs": 5
+        },
+        "original_random": {
+          "mean_best_fitness": 0.9862531470811803,
+          "optimum_hits": 0,
+          "runs": 5
+        },
+        "enhanced_ga": {
+          "mean_best_fitness": 0.9864894325020818,
+          "optimum_hits": 2,
+          "runs": 5
+        },
+        "enhanced_random": {
+          "mean_best_fitness": 0.9864739028457793,
+          "optimum_hits": 2,
+          "runs": 5
+        }
+      }
+    }
+  }
+}

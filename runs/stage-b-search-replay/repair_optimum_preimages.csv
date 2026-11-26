@@ -1,0 +1,3 @@
+repair_policy,target_chromosome,preimage_count,preimage_chromosomes
+original,"(3, 2, 1, 2)",1,"[[3, 2, 1, 2]]"
+error_per_face,"(3, 2, 1, 2)",6,"[[3, 2, 1, 2], [3, 2, 1, 3], [3, 2, 2, 2], [3, 2, 2, 3], [3, 2, 3, 2], [3, 2, 3, 3]]"
